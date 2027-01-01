@@ -4,7 +4,7 @@ resource "aws_instance" "web_server" {
   instance_type = "t3.micro"
 
   tags = {
-    Name        = "Ahmad-Terraform-Test"
+    Name        = "Ahmad-cloud"
     Environment = "Testing"
     ManagedBy   = "Terraform"
   }
