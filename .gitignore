@@ -1,0 +1,14 @@
+# AWS credentials
+.aws/
+
+# Terraform files
+**/.terraform/
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/terraform.tfvars
+**/crash.log
+
+# Sensitive files
+.env
+*.pem
+*.key
